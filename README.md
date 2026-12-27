@@ -1,4 +1,4 @@
-# File Chisel
+# <img src=".github/project-icon.svg" alt="" width="32" height="32" /> File Chisel
 
 File Chisel is a local macOS application that helps users safely reorganize their Documents, Downloads, and Desktop folders.
 
